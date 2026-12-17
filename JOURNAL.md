@@ -3,7 +3,7 @@ title: "Flight Controller"
 github: ""
 description: "A flight controller built for future projects that might need it."
 created_at: "2026-10-12"
-total_time: "40h 12m"
+total_time: "48h 12m"
 ---
 
 # October 12, 2026: Built Parts List
@@ -216,3 +216,30 @@ I'm fully done. Now I'm going to go ahead and resubmit this design after I get t
 ![](https://fabricate.hackclub-assets.com/62d7472c7e55c883831e3a0c31bb426a8d2a9885cc8338a5045b201ce390f307/image-png/Final3DModelV2_View2.png)
 
 **Total time spent: 2h**
+
+# December 3, 2026: Started Design V3
+<!-- fabricate:entry 4589 -->
+
+I started on the third version of this flight controller according to the reviewer's comments. I created a completely new layout from scratch. I added mounting holes and changed the layout of the regulators to match the recommended layouts.
+
+![](https://fabricate.hackclub-assets.com/464332aace9bea2d6bc0a7a4bdf513f3b1afed117652d53b224705049d4aa166/image-png/DesignV3Started.png)
+
+**Total time spent: 3h 30m**
+
+# December 14, 2026: Finished Design V3
+<!-- fabricate:entry 6308 -->
+
+I finished the 3rd version of the flight controller. It looks good although the parts are a lot closer to each other because of the mounting holes in the corners. Next I will route all of the components.
+
+![](https://fabricate.hackclub-assets.com/1b11d119560c6afa87ab810de59f9819959d9d08ca735d197c7ed426325e53de/image-png/DesignV3Finished.png)
+
+**Total time spent: 1h 30m**
+
+# December 17, 2026: Design V3 Almost Done
+<!-- fabricate:entry 6710 -->
+
+I worked a lot on the routing for the third version. Now all I have left is a few very annoying traces that need to go through multiple other front and back traces and then the fills for ground and power. I should be done soon and be ready to resubmit.
+
+![](https://fabricate.hackclub-assets.com/596912cc650ac37e269fb1c20823cade3348a48efb145fb1b7dfa40ca1fa74df/image-png/DesignV3AlmostDone.png)
+
+**Total time spent: 3h**
