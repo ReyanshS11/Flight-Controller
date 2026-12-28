@@ -3,7 +3,7 @@ title: "Flight Controller"
 github: ""
 description: "A flight controller built for future projects that might need it."
 created_at: "2026-10-12"
-total_time: "48h 12m"
+total_time: "50h 42m"
 ---
 
 # October 12, 2026: Built Parts List
@@ -94,7 +94,7 @@ I added in all of the connections for the MCU to peripherals in STM32CubeMX. I e
 # October 23, 2026: Wiring MCU
 <!-- fabricate:entry 1160 -->
 
-I started on the MCU wiring, including adding in the buttons and crystals needed for it. I also added in the jst connecters for the ESC and camera (I decided to add it in).
+I started on the MCU wiring, including adding in the buttons and crystals needed for it. Made sure I didn't miss any capacitors on important pins so it doesn't promptly explode in my face. I also added in the jst connecters for the ESC and camera (I decided to add it in).
 
 ![](https://fabricate.hackclub-assets.com/9198c4fdbfae8e402607a4e1cc4f97686d6d7395ff3e395209f38792ff37e535/image-png/StartedMCUWiring.png)
 
@@ -112,7 +112,7 @@ I finished wiring up the MCU and made the final touches to the schematic. Now, t
 # October 25, 2026: Switched Battery Chargers
 <!-- fabricate:entry 1261 -->
 
-I switched the battery charger I'm using from the BQ25883 to the BQ25887 so that I can get the cell balancing feature because it allows me to charge my battery using the USB safely.
+I switched the battery charger I'm using from the BQ25883 to the BQ25887 so that I can get the cell balancing feature because it allows me to charge my battery using the USB safely. This also mean I had to go ahead and rewire everything in the schematic which was hard bc the battery charger is probably the most complex component I have (wiring wise).
 
 ![](https://fabricate.hackclub-assets.com/9c0758d8d6dffc4e4c92e5293f81ec1b835d0f647b72513617a87ac0caf62884/image-png/SwitchedBatteryChargers.png)
 
@@ -166,7 +166,7 @@ I finished organizing the silkscreen for the components and I added in the 3d mo
 # November 4, 2026: Final Changes
 <!-- fabricate:entry 2171 -->
 
-I worked on the README.md a little bit and made the final changes. I realized that the LoRa module footprint wasn't correct so I had to change that and I made the labels for each component bigger and easier to read.
+I worked on the README.md a little bit and made the final changes. I realized that the LoRa module footprint wasn't correct so I had to change that and I made the labels for each component bigger and easier to read. I honestly did not know how much of a pain this was going to be and it ended up taking a lot longer than expected.
 
 ![](https://fabricate.hackclub-assets.com/ff0ac6b00d557aa647bcebd8b2ae8f9d813eb87ca24f36c86f685f2690edfd37/image-png/image.png)
 
@@ -193,7 +193,7 @@ I started working on a new version of the design that incorporates all of the ch
 # November 13, 2026: Wrote Firmware
 <!-- fabricate:entry 2944 -->
 
-I wrote all the firmware for the FC. Right now it just reads all of the sensors and outputs them to structs and variables which should be plenty for testing and calibration purposes. I plan to write all of the code for actually making the drone fly when I build the drone because I don't have any specs right now.
+I wrote all the firmware for the FC. Right now it just reads all of the sensors and outputs them to structs and variables which should be plenty for testing and calibration purposes (I'll have to calibrate sensors when I get the board). I plan to write all of the code for actually making the drone fly when I build the drone because I don't have any specs right now. I did make sure that the code won't blow anything up when I flash it for the first time so hopefully it won't.
 
 ![](https://fabricate.hackclub-assets.com/971f429e212aee88d6bff501ddcf363f4f9211c88470653c410681506728762d/image-png/FirmwareFinished.png)
 
@@ -211,7 +211,7 @@ I finished up the PCB layout and routing for the updated version. I made it a 4 
 # November 16, 2026: Completed PCB
 <!-- fabricate:entry 3240 -->
 
-I'm fully done. Now I'm going to go ahead and resubmit this design after I get the price of the PCB. I didn't add any mounting holes because I don't have any space and anyways I don't plan on mounting it that way. I'll probably mount it using a 3d print or simple tape.
+I'm fully done. Now I'm going to go ahead and resubmit this design after I get the price of the PCB. I realized I didn't have any mounting holes and I really don't feel like changing my whole design again bc I don't have space to add them now. And anyways I don't plan on mounting it that way. I'll probably mount it using a 3D printed enclosoure.
 
 ![](https://fabricate.hackclub-assets.com/62d7472c7e55c883831e3a0c31bb426a8d2a9885cc8338a5045b201ce390f307/image-png/Final3DModelV2_View2.png)
 
@@ -220,7 +220,7 @@ I'm fully done. Now I'm going to go ahead and resubmit this design after I get t
 # December 3, 2026: Started Design V3
 <!-- fabricate:entry 4589 -->
 
-I started on the third version of this flight controller according to the reviewer's comments. I created a completely new layout from scratch. I added mounting holes and changed the layout of the regulators to match the recommended layouts.
+I started on the third version of this flight controller according to the reviewer's comments. I created a completely new layout from scratch. I added mounting holes and changed the layout of the regulators to match the recommended layouts. Also, a cool little upside of this new design is that all of the connectors are very close to each other so things will (hopefully) be easier to wire later on.
 
 ![](https://fabricate.hackclub-assets.com/464332aace9bea2d6bc0a7a4bdf513f3b1afed117652d53b224705049d4aa166/image-png/DesignV3Started.png)
 
@@ -229,7 +229,7 @@ I started on the third version of this flight controller according to the review
 # December 14, 2026: Finished Design V3
 <!-- fabricate:entry 6308 -->
 
-I finished the 3rd version of the flight controller. It looks good although the parts are a lot closer to each other because of the mounting holes in the corners. Next I will route all of the components.
+I finished the 3rd version of the flight controller. It looks good although the parts are a lot closer to each other because of the mounting holes in the corners. I also changed the board layout again to accomodate for the size loss (this was very annoying to do with all of the bigger resistors+capacitors and sensetive components). Next I will route all of the components.
 
 ![](https://fabricate.hackclub-assets.com/1b11d119560c6afa87ab810de59f9819959d9d08ca735d197c7ed426325e53de/image-png/DesignV3Finished.png)
 
@@ -238,8 +238,27 @@ I finished the 3rd version of the flight controller. It looks good although the 
 # December 17, 2026: Design V3 Almost Done
 <!-- fabricate:entry 6710 -->
 
-I worked a lot on the routing for the third version. Now all I have left is a few very annoying traces that need to go through multiple other front and back traces and then the fills for ground and power. I should be done soon and be ready to resubmit.
+I worked a lot on the routing for the third version. I tried my best to keep things a lot neater than the previous version so there are neighboring traces connect to the microcontroller together rather than going all over the place. Now all I have left is a few very annoying traces that need to go through multiple other front and back traces and then the fills for ground and power. I should be done soon and be ready to resubmit.
 
 ![](https://fabricate.hackclub-assets.com/596912cc650ac37e269fb1c20823cade3348a48efb145fb1b7dfa40ca1fa74df/image-png/DesignV3AlmostDone.png)
 
 **Total time spent: 3h**
+
+# December 19, 2026: Finished Design V3 (Minus Silkscreen)
+<!-- fabricate:entry 6936 -->
+
+I completed all of the routings and fills for the PCB design. Now there are zero unrouted tracks left and DRC looks good. The only things that are left to do now are to organize the silkscreen and to get it ready for production. Some of the routings were pretty annoying and I had to move components and existing traces around quite a bit but I got it done pretty well I think.
+
+![](https://fabricate.hackclub-assets.com/84899959f2037defc567420e419e20305b601e9f95b82ffe8f02f7e6e8817113/image-png/DesignV3NoSilksreen.png)
+
+**Total time spent: 1h 30m**
+
+# December 28, 2026: Done With Silkscreen
+<!-- fabricate:entry 8366 -->
+
+I finished the silkscreen. What I did was I hid all of the silkscreens for components like capacitors and resistors since they were cluttering up the view and were extremely annoying to place effectively AND I really don't need to see the references for every single capacitor and resistor on the board. I moved the title and version number to the back so it doesn't collide with other things.
+
+![](https://fabricate.hackclub-assets.com/17853bf6031e14a54ed1cfcbde6ee8b2445545e49eedc2859227af0c88faeabd/image-png/PCBDesign_Back.png)
+![](https://fabricate.hackclub-assets.com/d4249c26b977d206fe513c712c5c4c08d355520d93340d86e7496a8e43ca06b2/image-png/PCBDesign_Front.png)
+
+**Total time spent: 1h**
