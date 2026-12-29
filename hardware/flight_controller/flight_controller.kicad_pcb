@@ -320,7 +320,7 @@
 			(effects
 				(font
 					(size 0.5 0.5)
-					(thickness 0.15)
+					(thickness 0.125)
 				)
 			)
 		)
@@ -587,7 +587,7 @@
 			(uuid "4b92c8c2-096e-40b8-b854-1b9f0d5a2e6d")
 		)
 		(embedded_fonts no)
-		(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/L0603_L1.6-W0.8-H0.5_BEAD.wrl"
+		(model "C:/Reyansh/Flight Controller/hardware/lib/lcsc/easyeda2kicad.3dshapes/L0603_L1.6-W0.8-H0.5_BEAD.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -848,7 +848,7 @@
 			(uuid "f54dcc6d-32fd-4914-8aa1-fd43a4e3a078")
 		)
 		(embedded_fonts no)
-		(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/SW-SMD_L3.9-W2.9-H2.0-LS4.8.wrl"
+		(model "C:/Reyansh/Flight Controller/hardware/lib/lcsc/easyeda2kicad.3dshapes/SW-SMD_L3.9-W2.9-H2.0-LS4.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2014,7 +2014,7 @@
 			(effects
 				(font
 					(size 0.5 0.5)
-					(thickness 0.15)
+					(thickness 0.125)
 				)
 			)
 		)
@@ -2201,7 +2201,7 @@
 			(uuid "37ac6df3-80e6-4b84-ab6a-b04d99f3ce81")
 		)
 		(embedded_fonts no)
-		(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/FC-135R_L3.2-W1.5.wrl"
+		(model "C:/Reyansh/Flight Controller/hardware/lib/lcsc/easyeda2kicad.3dshapes/FC-135R_L3.2-W1.5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3814,7 +3814,7 @@
 			(effects
 				(font
 					(size 0.5 0.5)
-					(thickness 0.15)
+					(thickness 0.125)
 				)
 			)
 		)
@@ -4041,7 +4041,7 @@
 			(uuid "9d5239d9-8988-4a4d-aee4-d69068c3e637")
 		)
 		(embedded_fonts no)
-		(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/IND-SMD_L4.0-W4.0-A.wrl"
+		(model "C:/Reyansh/Flight Controller/hardware/lib/lcsc/easyeda2kicad.3dshapes/IND-SMD_L4.0-W4.0-A.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4060,7 +4060,7 @@
 		(descr "JST SH series connector, SM06B-SRSS-TB (http://www.jst-mfg.com/product/pdf/eng/eSH.pdf)")
 		(tags "connector JST SH horizontal")
 		(property "Reference" "J2"
-			(at 6.3862 0.0254 180)
+			(at 6.3862 0.0254 0)
 			(layer "F.SilkS")
 			(uuid "80c0b81f-4615-43ac-bb28-b2cde38a0f10")
 			(effects
@@ -4675,7 +4675,7 @@
 			(effects
 				(font
 					(size 0.5 0.5)
-					(thickness 0.15)
+					(thickness 0.125)
 				)
 			)
 		)
@@ -4942,7 +4942,7 @@
 			(uuid "083a98cd-5d2a-4373-af38-060b10520560")
 		)
 		(embedded_fonts no)
-		(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/L0402_L1.0-W0.5-H0.5_BEAD.wrl"
+		(model "C:/Reyansh/Flight Controller/hardware/lib/lcsc/easyeda2kicad.3dshapes/L0402_L1.0-W0.5-H0.5_BEAD.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5446,7 +5446,7 @@
 			(uuid "201deb06-7bad-410f-9e81-3adb55325a2f")
 		)
 		(embedded_fonts no)
-		(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/LGA-10_L2.0-W2.0-P0.50-TL_BMP581.wrl"
+		(model "C:/Reyansh/Flight Controller/hardware/lib/lcsc/easyeda2kicad.3dshapes/LGA-10_L2.0-W2.0-P0.50-TL_BMP581.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6212,7 +6212,7 @@
 			(effects
 				(font
 					(size 0.5 0.5)
-					(thickness 0.15)
+					(thickness 0.125)
 				)
 			)
 		)
@@ -6499,7 +6499,7 @@
 			(uuid "4a3ab152-df7e-4279-8b0d-70a4f55adb7e")
 		)
 		(embedded_fonts no)
-		(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/L2520.wrl"
+		(model "C:/Reyansh/Flight Controller/hardware/lib/lcsc/easyeda2kicad.3dshapes/L2520.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6760,7 +6760,7 @@
 			(uuid "a07c88bf-4a13-4a59-a732-b3ff4937b801")
 		)
 		(embedded_fonts no)
-		(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/SW-SMD_L3.9-W2.9-H2.0-LS4.8.wrl"
+		(model "C:/Reyansh/Flight Controller/hardware/lib/lcsc/easyeda2kicad.3dshapes/SW-SMD_L3.9-W2.9-H2.0-LS4.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7580,7 +7580,7 @@
 			(uuid "84a1658a-040d-424c-96fa-0c76c94c5c26")
 		)
 		(embedded_fonts no)
-		(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/VFQFPN-24_L4.0-W4.0-H0.9-P0.50.wrl"
+		(model "C:/Reyansh/Flight Controller/hardware/lib/lcsc/easyeda2kicad.3dshapes/VFQFPN-24_L4.0-W4.0-H0.9-P0.50.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8501,7 +8501,7 @@
 		(descr "JST XH series connector, S3B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf)")
 		(tags "connector JST XH horizontal")
 		(property "Reference" "J5"
-			(at -4.4342 3.572 180)
+			(at -4.4342 3.572 0)
 			(layer "F.SilkS")
 			(uuid "e31790b8-7434-4776-a1f4-d2de43b78662")
 			(effects
@@ -10208,18 +10208,18 @@
 		(property "Reference" "X1"
 			(at -2.5576 2.8058 0)
 			(layer "F.SilkS")
-			(uuid "545020d2-5a89-41ab-8584-6607e2d1cf2d")
+			(uuid "d920bdf6-6ae1-45c8-85f1-f583173bac92")
 			(effects
 				(font
 					(size 0.5 0.5)
-					(thickness 0.15)
+					(thickness 0.125)
 				)
 			)
 		)
 		(property "Value" "X322525MOB4SI"
 			(at 0 4.85 0)
 			(layer "F.Fab")
-			(uuid "7bcd2f62-c34a-46a7-9b08-e4a51f76ae57")
+			(uuid "3c5d36b9-3c39-4761-805c-737ddad8815d")
 			(effects
 				(font
 					(size 1 1)
@@ -10231,7 +10231,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "93680e68-a87a-471b-870e-d4225ca90005")
+			(uuid "d27d44fe-a2d5-40c7-a0ce-f1c89ee2da78")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10242,7 +10242,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6822d3da-5e62-48ba-8d8e-693f72af7935")
+			(uuid "5192d569-7b03-4016-91f3-6a8a551d1201")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10468,7 +10468,7 @@
 			(uuid "047b6142-c5fd-4ebe-9818-c89e459ebb03")
 		)
 		(embedded_fonts no)
-		(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/CRYSTAL-SMD_4P-L3.2-W2.5-BL.wrl"
+		(model "C:/Reyansh/Flight Controller/hardware/lib/lcsc/easyeda2kicad.3dshapes/CRYSTAL-SMD_4P-L3.2-W2.5-BL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10485,7 +10485,7 @@
 		(uuid "86c18114-2798-4095-9031-2f3574d238bf")
 		(at 77.5208 52.1862 -90)
 		(property "Reference" "Card1"
-			(at 9.104 0.0254 180)
+			(at 9.104 0.0254 0)
 			(layer "F.SilkS")
 			(uuid "2738f28f-5387-403a-82ae-4303307e0cce")
 			(effects
@@ -10875,15 +10875,15 @@
 			(uuid "d2730260-bedb-46b3-bdb1-2ad65fef60a8")
 		)
 		(embedded_fonts no)
-		(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/TF-SMD_TF-01A.wrl"
+		(model "C:/Reyansh/Flight Controller/hardware/lib/lcsc/easyeda2kicad.3dshapes/TF-SMD_TF-01A.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -5.25 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -11925,15 +11925,15 @@
 			(uuid "eda2d5fd-b943-492b-9584-a5f38b2267cb")
 		)
 		(embedded_fonts no)
-		(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/USB-C-SMD_TYPE-C-6PIN-2MD-073.wrl"
+		(model "C:/Reyansh/Flight Controller/hardware/lib/lcsc/easyeda2kicad.3dshapes/USB-C-SMD_TYPE-C-6PIN-2MD-073.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -1.25 1.5)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -12670,15 +12670,15 @@
 			(uuid "2034e01d-4788-4a5a-b050-9487061b5f68")
 		)
 		(embedded_fonts no)
-		(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/VQFN-15_L3.0-W2.5-H0.9-P0.50-BL.wrl"
+		(model "C:/Reyansh/Flight Controller/hardware/lib/lcsc/easyeda2kicad.3dshapes/VQFN-15_L3.0-W2.5-H0.9-P0.50-BL.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0.25 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 270)
+				(xyz -0 -0 -90)
 			)
 		)
 	)
@@ -15051,7 +15051,7 @@
 			(effects
 				(font
 					(size 0.5 0.5)
-					(thickness 0.15)
+					(thickness 0.125)
 				)
 			)
 		)
@@ -15338,7 +15338,7 @@
 			(uuid "cbddc3bf-4e5b-4060-9a28-5bea25aa4714")
 		)
 		(embedded_fonts no)
-		(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/LED0603_Inf.wrl"
+		(model "C:/Reyansh/Flight Controller/hardware/lib/lcsc/easyeda2kicad.3dshapes/LED0603_Inf.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16215,7 +16215,7 @@
 			(uuid "04a558ff-ba1d-407f-8eb9-e58770a03780")
 		)
 		(embedded_fonts no)
-		(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/LGA-14_L2.5-W3.0-H0.9-P0.50.wrl"
+		(model "C:/Reyansh/Flight Controller/hardware/lib/lcsc/easyeda2kicad.3dshapes/LGA-14_L2.5-W3.0-H0.9-P0.50.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16707,7 +16707,7 @@
 			(uuid "b3947208-eb76-4212-be32-30af4492fbbc")
 		)
 		(embedded_fonts no)
-		(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/GPSM-SMD_24P-L16.0-W12.2-P1.10-TL.wrl"
+		(model "C:/Reyansh/Flight Controller/hardware/lib/lcsc/easyeda2kicad.3dshapes/GPSM-SMD_24P-L16.0-W12.2-P1.10-TL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17042,7 +17042,7 @@
 		(uuid "d50be271-d87b-44d9-b459-ce987df74ba9")
 		(at 133.4382 52.828 -90)
 		(property "Reference" "U6"
-			(at -2.4598 2.4504 180)
+			(at -2.4598 2.4504 0)
 			(layer "F.SilkS")
 			(uuid "4ed71b36-7090-40f5-97a1-5f21e4196375")
 			(effects
@@ -17417,7 +17417,7 @@
 			(uuid "7a351646-db8d-46a3-a5be-835ff53b33dd")
 		)
 		(embedded_fonts no)
-		(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/VLGA-12_L2.0-W2.0-P0.50-BL.wrl"
+		(model "C:/Reyansh/Flight Controller/hardware/lib/lcsc/easyeda2kicad.3dshapes/VLGA-12_L2.0-W2.0-P0.50-BL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18634,7 +18634,7 @@
 			(uuid "92a5c01b-a38f-42b9-8053-e6983ed1943e")
 		)
 		(embedded_fonts no)
-		(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95.wrl"
+		(model "C:/Reyansh/Flight Controller/hardware/lib/lcsc/easyeda2kicad.3dshapes/SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18975,7 +18975,7 @@
 			(effects
 				(font
 					(size 0.5 0.5)
-					(thickness 0.15)
+					(thickness 0.125)
 				)
 			)
 		)
@@ -19202,7 +19202,7 @@
 			(uuid "25f91ba7-0c92-4a3a-97f8-e0413a180f0b")
 		)
 		(embedded_fonts no)
-		(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/IND-SMD_L3.0-W3.0-H1.5.wrl"
+		(model "C:/Reyansh/Flight Controller/hardware/lib/lcsc/easyeda2kicad.3dshapes/IND-SMD_L3.0-W3.0-H1.5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20555,7 +20555,7 @@
 			(uuid "b5466627-327b-4ddd-927d-f1145b557a09")
 		)
 		(embedded_fonts no)
-		(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/LQFP-100_L14.0-W14.0-H1.4-LS16.0-P0.50.wrl"
+		(model "C:/Reyansh/Flight Controller/hardware/lib/lcsc/easyeda2kicad.3dshapes/LQFP-100_L14.0-W14.0-H1.4-LS16.0-P0.50.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22276,7 +22276,7 @@
 			(effects
 				(font
 					(size 0.5 0.5)
-					(thickness 0.15)
+					(thickness 0.125)
 				)
 			)
 		)
@@ -22542,15 +22542,15 @@
 			(uuid "a04cc101-497c-4f82-9080-a3653d5d9cba")
 		)
 		(embedded_fonts no)
-		(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/ANT-SMD_UFL-R-SMT-1-10.wrl"
+		(model "C:/Reyansh/Flight Controller/hardware/lib/lcsc/easyeda2kicad.3dshapes/ANT-SMD_UFL-R-SMT-1-10.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.5 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 270)
+				(xyz -0 -0 -90)
 			)
 		)
 	)

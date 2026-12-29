@@ -1,7 +1,7 @@
 # Express Flight Controller
 Express is a feature-packed flight controller for drones.
 
-![Final Design](</screenshots/Final Design V2/Final3DModelV2_View1.png>)
+![Final Design](</screenshots/Final Design V3/3DModel_View1.png>)
 
 ## Key Features
 - STM32H743VIT6 microcontroller for speed and performance
@@ -19,7 +19,7 @@ Express is a feature-packed flight controller for drones.
 - Comprised of four layers, front and back copper along with two copper planes for PWR and GND
 - Silkscreen for organization and ease of use
 
-![Final Design](</screenshots/Final Design V2/Final3DModelV2_View2.png>)
+![Final Design](</screenshots/Final Design V3/3DModel_View2.png>)
 
 ## Firmware
 The current firmware reads data from all sensors, callibration and further upgrades to be done when PCB is manufactured.
@@ -37,6 +37,8 @@ Although I built it for these components, it should work for pretty much anythin
 I built this both as a wy to learn more about electronics, but also to be able to use this in future projects if I ever make a drone.
 
 ## Schematic and Design
-![Final Design](</screenshots/Final Design V2/SchematicFinalV2.png>)
+![Final Design](</screenshots/Final Design V3/Schematic.png>)
 
-![Final Design](</screenshots/Final Design V2/FinalPCBDesignV2.png>)
+![Final Design](</screenshots/Final Design V3/PCBDesign_Front.png>)
+
+![Final Design](</screenshots/Final Design V3/PCBDesign_Back.png>)
