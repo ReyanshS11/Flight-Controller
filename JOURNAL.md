@@ -3,7 +3,7 @@ title: "Flight Controller"
 github: ""
 description: "A flight controller built for future projects that might need it."
 created_at: "2026-10-12"
-total_time: "50h 42m"
+total_time: "52h 12m"
 ---
 
 # October 12, 2026: Built Parts List
@@ -262,3 +262,13 @@ I finished the silkscreen. What I did was I hid all of the silkscreens for compo
 ![](https://fabricate.hackclub-assets.com/d4249c26b977d206fe513c712c5c4c08d355520d93340d86e7496a8e43ca06b2/image-png/PCBDesign_Front.png)
 
 **Total time spent: 1h**
+
+# December 28, 2026 (entry 2): Ready For Submission
+<!-- fabricate:entry 8375 -->
+
+I am finally done with the project! I went through, added in all of the 3D models for the components, downloaded gerbers, and got everything ready in JLCPCB (just to check prices and keep an order in my cart so I can easily order it later).  Everything looks good, time for submission!
+
+![](https://fabricate.hackclub-assets.com/e96d9e74f45b54da7f99fae821635e69cdd4ad94ace48d8e7bbe9999bc40d898/image-png/3DModel_View1.png)
+![](https://fabricate.hackclub-assets.com/353a9f95ce7728cee511c53ba526500d68327c58028225846d792bd3dd702268/image-png/3DModel_View2.png)
+
+**Total time spent: 1h 30m**
